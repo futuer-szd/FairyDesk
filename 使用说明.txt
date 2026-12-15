@@ -1,0 +1,6 @@
+FairyDesk 1.0.0 · Windows x64 / AVX2
+将完整目录解压到当前用户的固定位置。请先核对发布页 SHA-256 并审阅安装脚本。
+普通用户在此目录用 PowerShell 7 执行 .\Install.ps1 -CheckOnly 静音检查。执行 .\Install.ps1 注册当前用户语音，再打开 FairyDesk.exe。
+可选的 .\Enable-Codex.ps1 需要 PowerShell 7.5 以上，在已有的 Codex 配置中添加三项钩子。请在 /hooks 手动审核。
+PublishVoice.ps1 为可选的管理员脚本，仅在需要全机 SAPI5 列表条目时使用。不要以管理员身份运行应用。
+请勿移动已注册的目录。来源与许可见 licenses。项目说明 https://github.com/futuer-szd/FairyDesk
