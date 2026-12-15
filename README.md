@@ -38,4 +38,4 @@ FairyDesk 是一款在 Windows 上离线运行的中文朗读工具。粘贴文�
 
 这是非官方社区项目，与《绝区零》、米哈游、OpenAI 和微软无隶属或合作关系。请尊重角色、声音及相关素材的权利，勿用于冒充、欺骗或未经授权的商业用途。合成结果可能出现错音、漏读和不自然的停顿。
 
-模型来自[白菜工厂1145号员工](https://huggingface.co/baicai1145/GPT-SoVITS-STAR)的 [Fairy 社区镜像](https://huggingface.co/UnlimitedBurst/GPT-SoVITS)。感谢 GPT-SoVITS、GPT-SoVITS-RS、ONNX Runtime 和中英文词典项目。各组件适用各自的许可，详见[来源及修改说明](licenses/SOURCES.md)与[许可文件](licenses/)。本仓库未包含原始参考录音或个人 Codex 配置。
+模型来自[白菜工厂1145号员工](https://huggingface.co/baicai1145/GPT-SoVITS-STAR)的 [Fairy 社区镜像](https://huggingface.co/UnlimitedBurst/GPT-SoVITS)。感谢 GPT-SoVITS、GPT-SoVITS-RS、ONNX Runtime 和中英文词典项目。各组件适用各自的许可，详见[来源及修改说明](licenses/SOURCES.md)与[许可文件](licenses/)。
