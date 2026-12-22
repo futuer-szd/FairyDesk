@@ -32,6 +32,7 @@ FairyDesk 是一款在 Windows 上离线运行的中文朗读工具。粘贴文�
 
 - **Windows 语音列表**　部分传统软件只枚举全机条目。确有需要时，先完成当前用户安装，再单独以管理员身份运行 [PublishVoice.ps1](PublishVoice.ps1)。其他账户也可能看到名称，组件仍只为安装账户注册。
 - **Codex**　安装后用 PowerShell 7.5 或更高版本执行 [`.\Enable-Codex.ps1`](Enable-Codex.ps1)。它会合并当前用户的 `hooks.json`，已有文件会先保留备份。用 `/hooks` 逐项审核 Stop、PermissionRequest 和 PostCompact。可只信任需要的事件。播报过程中遇到新事件会跳过。切换至朗读要点或回复时请留意周围的人可能听到敏感内容。
+- **修复旧版 Codex 提醒**　v1.0.0 压缩包中的脚本会生成 PowerShell 无法直接执行的带引号路径。请将仓库中的最新版 [Enable-Codex.ps1](Enable-Codex.ps1) 保存到原 `FairyDesk.exe` 所在目录，用 PowerShell 7.5 或更高版本重新执行 `.\Enable-Codex.ps1`。脚本只迁移指向当前程序的旧版命令，保留其他钩子和信任设置。路径含空格时，需确保 Codex 能通过 PATH 找到 `pwsh`。在 `/hooks` 中重新审核已更改的命令，然后完全退出并重启 Codex。
 - **自行编译**　[build.ps1](build.ps1) 使用 Visual Studio 2022 C++ 工具链、Windows SDK 和 .NET Framework 编译器。按本机版本调整脚本顶部路径。运行还需发布包中的 data、models 和 onnxruntime.dll。
 
 ## 声明
